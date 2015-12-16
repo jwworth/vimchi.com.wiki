@@ -1,0 +1,7 @@
+# Talk Proposals
+
+Please add upcoming talk ideas or suggestions here.
+
+* Essential Vim plugins
+* Exploring sensible.vim
+* Intro to Vimscript
