@@ -1,4 +1,4 @@
-# Talk Proposals
+# :talk_proposals
 
 Please add upcoming talk ideas or suggestions here.
 
