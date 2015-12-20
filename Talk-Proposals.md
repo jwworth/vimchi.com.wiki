@@ -5,3 +5,4 @@ Please add upcoming talk ideas or suggestions here.
 * Essential Vim plugins
 * Exploring sensible.vim
 * Intro to Vimscript
+* Vim's Flavor of Regex for Pattern Matching
